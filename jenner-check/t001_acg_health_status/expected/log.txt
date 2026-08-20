@@ -1,0 +1,74 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.samp_raw
+
+NOTE: Processing inline DATALINES (23 lines)
+
+NOTE: Read 23 rows from DATALINES.
+NOTE: Wrote work.samp_raw (23 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT rub defined (6 ranges).
+NOTE: DATA samp
+
+
+NOTE: Read 21 rows from work.samp_raw.
+NOTE: Wrote samp (21 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset base has 2 observations and 2 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset num_1 has 2 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Table rub_1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset num_2 has 2 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Table rub_2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset num_3 has 2 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Table rub_3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset num_4 has 2 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Table rub_4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset num_5 has 2 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Table rub_5 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA part1
+
+
+NOTE: Read 2 rows from rub_1.
+NOTE: Read 2 rows from rub_2.
+NOTE: Read 2 rows from rub_3.
+NOTE: Read 2 rows from rub_4.
+NOTE: Read 2 rows from rub_5.
+NOTE: Wrote part1 (10 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=part1
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables

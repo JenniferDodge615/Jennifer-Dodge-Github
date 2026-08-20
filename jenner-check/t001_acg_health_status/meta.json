@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_acg_health_status",
+  "source_file": "03 ACG Health Status.sas",
+  "source_blob_sha": "38d9fadd7041251744005654efa2174a51065e12",
+  "source_commit": "faea0b2ae7a38e8e35d21af61ece72c7e1e9d267",
+  "notes": "Adapted from Part 1 of the ACG Health Status script: PROC SUMMARY denominator/numerator by RUB risk category, joined via PROC SQL into a rate table. Original reads jdodge.samp (external claims libname) and formats rub./bp./subpop. maintained outside the repo; this bundle substitutes a small inline member-month sample (year, rub, mm_ave) and a PROC FORMAT for `rub.` inferred from standard ACG resource-utility-band labels. The PROC SUMMARY/PROC SQL logic and macro structure are unmodified from the original."
+}

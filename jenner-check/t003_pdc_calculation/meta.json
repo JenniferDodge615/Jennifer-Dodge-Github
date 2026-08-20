@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_pdc_calculation",
+  "source_file": "PDC calculation.txt",
+  "source_blob_sha": "9ee39972d2f8f1fb4b5948b9d89ccfb21943908a",
+  "source_commit": "faea0b2ae7a38e8e35d21af61ece72c7e1e9d267",
+  "notes": "Adapted from the PDC (percent of days covered) rate query -- 'What percentage of my patients have medication on hand for 80% of days?'. Original is plain SQL (no PROC SQL wrapper) against `population`/`store` tables in the author's warehouse. This bundle wraps the identical numerator/denominator subquery join in PROC SQL and substitutes small inline population (8 rows, 3 PDC measures, 2 performance periods) and store/NPI attribution tables. Added format=yymmdd10. on the selected period_end column (PROC SQL doesn't carry the DATA step format through the subquery) and an ORDER BY for deterministic row order; the join and rate-calculation logic are otherwise unmodified from the original."
+}
