@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T10:45:00Z",
+  "_captured_run_id": "r_06b2c645a5024a4a87b0bf16f2cdf77e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.population (8 rows, 6 columns).",
+    "NOTE: Wrote work.store (3 rows, 1 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

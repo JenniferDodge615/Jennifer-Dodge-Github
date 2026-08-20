@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T10:35:00Z",
+  "_captured_run_id": "r_ac3e77e07a3d41009e84a3f71a24750f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT rub defined (6 ranges).",
+    "NOTE: Wrote samp (21 rows, 3 columns).",
+    "NOTE: Table rub_5 created.",
+    "NOTE: DATA part1"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

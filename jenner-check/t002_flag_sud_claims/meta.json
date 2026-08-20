@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_flag_sud_claims",
+  "source_file": "Flagging SUD claims in SAS.txt",
+  "source_blob_sha": "7246f8f6c66e04af1dbcfb50c5474abe76e3ba9d",
+  "source_commit": "faea0b2ae7a38e8e35d21af61ece72c7e1e9d267",
+  "notes": "Adapted from the CARRIER and CARRIER_LINE sections of the SUD-claims-flagging loop (the file is SAS despite the .txt extension). Original reads claims._base_&data_version._carrier / _carrier_line from a claims libname pointed at &myfiles_root, and there are 7 more file-type sections (dme, dme_line, hha, hospice, inpatient, outpatient, snf) using the same pattern this bundle demonstrates. This bundle substitutes small inline CARRIER/CARRIER_LINE-shaped claims tables (5 and 3 rows respectively, 2 flagged in each) and keeps the substr-based ICD-10 diagnosis-code matching and the union/dedup logic unmodified. Added an explicit ORDER BY before the final PROC PRINT so the captured listing is deterministic across runs (PROC SQL row order is otherwise unspecified for a plain UNION ALL) -- not present in the original."
+}

@@ -1,0 +1,62 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.claims_base_carrier
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.claims_base_carrier (5 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.claims_base_carrier_line
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.claims_base_carrier_line (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA carrier_temp
+
+
+NOTE: Read 5 rows from work.claims_base_carrier.
+NOTE: Wrote carrier_temp (5 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA carrier_temp_id
+
+
+NOTE: Read 2 rows from carrier_temp.
+NOTE: Wrote carrier_temp_id (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA carrier_line_temp
+
+
+NOTE: Read 3 rows from work.claims_base_carrier_line.
+NOTE: Wrote carrier_line_temp (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA carrier_line_temp_id
+
+
+NOTE: Read 2 rows from carrier_line_temp.
+NOTE: Wrote carrier_line_temp_id (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table sud_claims_r21 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table sud_claims_r21_sorted created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=sud_claims_r21_sorted
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables

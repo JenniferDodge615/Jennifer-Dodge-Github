@@ -1,0 +1,13 @@
+
+year  measure_num    measure_name   N          rate
+2013            5  Healthy User    23   0.247311828
+2019            5  Healthy User    34  0.3269230769
+2013            6  Low Risk        21  0.2258064516
+2019            6  Low Risk        20  0.1923076923
+2013            7  Moderate Risk   18  0.1935483871
+2019            7  Moderate Risk   19  0.1826923077
+2013            8  High Risk       16  0.1720430108
+2019            8  High Risk       17  0.1634615385
+2013            9  Very High Risk  15  0.1612903226
+2019            9  Very High Risk  14  0.1346153846
+
